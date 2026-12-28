@@ -6,6 +6,18 @@ Jogo de exploração em primeira pessoa em um jardim ensolarado, com trilhas ent
 
 O jogo inteiro está no [index.html](index.html). O navegador gera a geometria, as texturas e o áudio localmente com JavaScript, WebGL 2 e Web Audio.
 
+## Criação com IA
+
+O Codex usou o [prompt original](PROMPT.md) para ampliar uma versão anterior do jogo e testar o resultado no navegador.
+
+| Dados da execução | Valor |
+| --- | --- |
+| Modelo registrado pelo Codex | `gpt-6.3-astra` |
+| Esforço de raciocínio | `ultra` |
+| Tempo de execução do prompt | **17 min 36 s** |
+
+O tempo inclui a implementação e os testes. A publicação no GitHub e as atualizações do README ocorreram depois.
+
 ## Como jogar
 
 1. Baixe o [arquivo do jogo](https://raw.githubusercontent.com/edsonccordeiro/jardim-de-aurelia/main/index.html) e salve-o como `index.html`.
@@ -31,7 +43,3 @@ Se o navegador bloquear a captura do mouse, clique e arraste para olhar ao redor
 O modo automático ajusta a resolução interna e os efeitos para buscar intervalos abaixo de 30 ms entre quadros. O resultado depende do navegador e do equipamento.
 
 Em **Configurações → Testar desempenho**, um percurso de 15 segundos mede a média, o percentil 99, o pico e a quantidade de quadros acima de 30 ms.
-
-## Origem
-
-O [prompt original](PROMPT.md) descreve a proposta do jogo, as prioridades visuais e as metas de tamanho e desempenho.

@@ -1,5 +1,7 @@
 # Jardim de Aurélia
 
+![Vista em primeira pessoa do Jardim de Aurélia, com o coreto ao centro, um caminho florido e a fonte à direita.](assets/jardim-de-aurelia.jpg)
+
 Jogo de exploração em primeira pessoa em um jardim ensolarado, com trilhas entre canteiros, um lago e um coreto. Reúna as três luzes douradas, volte à mesa do coreto e pressione **E** para tomar café.
 
 O jogo inteiro está no [index.html](index.html). O navegador gera a geometria, as texturas e o áudio localmente com JavaScript, WebGL 2 e Web Audio.
